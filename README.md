@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+I'm currently exploring vibecoding and AI
 <!--
 **lateshb/lateshb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
